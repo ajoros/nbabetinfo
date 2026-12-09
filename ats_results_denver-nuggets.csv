@@ -1,21 +1,22 @@
 date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
 10/22,away,Okla City,7,7.5,L,12,-4.5
-10/24,home,New Orleans,27,-11.5,W,6,-5.5
+10/24,home,New Orleans,28,-11.5,W,6,-5.5
 10/26,home,Golden State,20,-6.5,L,20,-26.5
-10/28,away,New Orleans,27,-4.5,W,13,8.5
+10/28,away,New Orleans,28,-4.5,W,13,8.5
 10/30,away,Phoenix,21,-4.5,W,7,2.5
 11/02,home,Portland,6,-4.5,L,8,-12.5
-11/04,home,Toronto,14,-4.5,W,19,14.5
-11/07,neutral,Indiana,19,-8.5,W,12,3.5
+11/04,home,Toronto,13,-4.5,W,19,14.5
+11/07,neutral,Indiana,18,-8.5,W,12,3.5
 11/09,away,Houston,2,4.5,L,10,-5.5
 11/11,away,Memphis,11,-3.5,W,5,1.5
-11/14,away,New Orleans,27,-12.5,W,8,-4.5
+11/14,away,New Orleans,28,-12.5,W,8,-4.5
 11/16,home,Phoenix,21,-10.5,L,12,-22.5
-11/18,home,Boston,4,2.5,W,4,6.5
+11/18,home,Boston,3,2.5,W,4,6.5
 11/20,home,Houston,2,1.5,W,9,10.5
-11/22,away,Chicago,23,-9.5,W,6,-3.5
-11/24,home,Dallas,18,-7.5,L,19,-26.5
+11/22,away,Chicago,26,-9.5,W,6,-3.5
+11/24,home,Dallas,19,-7.5,L,19,-26.5
 11/27,away,Utah,22,-9.5,W,13,3.5
-11/29,away,Toronto,14,-2.5,L,13,-15.5
+11/29,away,Toronto,13,-2.5,L,13,-15.5
 11/30,away,Detroit,5,4.5,L,13,-8.5
 12/02,away,Philadelphia,10,-8.5,L,16,-24.5
+12/06,home,Sacramento,30,-14.5,W,13,-1.5
