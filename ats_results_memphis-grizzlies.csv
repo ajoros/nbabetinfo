@@ -1,28 +1,29 @@
 date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
-10/21,home,Utah,22,-1.5,W,20,18.5
-10/23,away,Golden State,18,4.5,W,3,7.5
+10/21,home,Utah,23,-1.5,W,20,18.5
+10/23,away,Golden State,20,4.5,W,3,7.5
 10/25,away,Sacramento,30,-4.5,W,11,6.5
-10/26,away,Utah,22,-1.5,W,5,3.5
+10/26,away,Utah,23,-1.5,W,5,3.5
 10/29,away,Portland,10,7.5,W,21,28.5
 10/31,home,Sacramento,30,-7.5,W,31,23.5
 11/02,home,New Orleans,28,-5.5,L,1,-6.5
-11/04,home,Indiana,19,-5.5,L,4,-9.5
+11/04,home,Indiana,18,-5.5,L,4,-9.5
 11/06,home,Okla City,5,4.5,L,31,-26.5
-11/09,away,Toronto,14,-1.5,W,16,14.5
-11/11,home,Denver,13,3.5,L,5,-1.5
+11/09,away,Toronto,15,-1.5,W,16,14.5
+11/11,home,Denver,14,3.5,L,5,-1.5
 11/13,away,New Orleans,28,-3.5,W,31,27.5
 11/14,home,Brooklyn,27,-4.5,W,19,14.5
-11/16,away,Washington,26,-3.5,W,16,12.5
-11/18,away,Cleveland,20,4.5,W,3,7.5
-11/19,home,Golden State,18,-5.5,W,28,22.5
+11/16,away,Washington,25,-3.5,W,16,12.5
+11/18,away,Cleveland,19,4.5,W,3,7.5
+11/19,home,Golden State,20,-5.5,W,28,22.5
 11/21,away,Minnesota,4,5.5,L,9,-3.5
-11/23,away,Charlotte,25,-2.5,W,6,3.5
-11/25,home,LA Clippers,24,-7.5,W,18,10.5
+11/23,away,Charlotte,24,-2.5,W,6,3.5
+11/25,home,LA Clippers,26,-7.5,W,18,10.5
 11/27,away,Minnesota,4,2.5,W,5,7.5
-11/29,home,LA Lakers,7,4.5,L,8,-3.5
-12/01,away,Philadelphia,15,3.5,L,6,-2.5
-12/02,away,Detroit,6,3.5,L,8,-4.5
+11/29,home,LA Lakers,6,4.5,L,8,-3.5
+12/01,away,Philadelphia,13,3.5,L,6,-2.5
+12/02,away,Detroit,7,3.5,L,8,-4.5
 12/05,away,Portland,10,3.5,W,14,17.5
 12/08,home,San Antonio,1,9.5,L,18,-8.5
 12/12,home,Milwaukee,29,-8.5,W,33,24.5
-12/14,home,Golden State,18,-1.5,W,6,4.5
+12/14,home,Golden State,20,-1.5,W,6,4.5
+12/16,home,Miami,12,1.5,W,7,8.5
