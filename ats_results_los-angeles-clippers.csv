@@ -5,8 +5,8 @@ date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
 10/28,home,LA Lakers,7,-1.5,L,16,-17.5
 10/30,away,Minnesota,4,6.5,L,26,-19.5
 11/01,away,Golden State,20,1.5,L,12,-10.5
-11/02,home,Toronto,19,6.5,L,7,-0.5
-11/04,home,Miami,17,6.5,L,1,5.5
+11/02,home,Toronto,17,6.5,L,7,-0.5
+11/04,home,Miami,19,6.5,L,1,5.5
 11/08,home,New Orleans,28,1.5,W,16,17.5
 11/10,away,Phoenix,21,3.5,L,23,-19.5
 11/13,home,Okla City,5,6.5,W,1,7.5
@@ -24,9 +24,10 @@ date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
 12/10,home,Houston,3,9.5,L,14,-4.5
 12/13,away,San Antonio,1,9.5,L,5,4.5
 12/16,away,Charlotte,22,4.5,L,23,-18.5
-12/18,away,Miami,17,9.5,L,11,-1.5
-12/20,home,Indiana,16,5.5,L,8,-2.5
+12/18,away,Miami,19,9.5,L,11,-1.5
+12/20,home,Indiana,15,5.5,L,8,-2.5
 12/21,home,Denver,10,10.5,L,38,-27.5
 12/23,home,Golden State,20,5.5,W,5,10.5
 12/26,home,Memphis,8,9.5,L,22,-12.5
 12/27,home,Philadelphia,14,11.5,L,2,9.5
+12/29,away,Indiana,15,8.5,L,2,6.5
