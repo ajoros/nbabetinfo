@@ -1,34 +1,35 @@
 date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
 10/20,away,San Antonio,1,-1.5,W,12,10.5
-10/22,home,Denver,10,-7.5,W,12,4.5
-10/25,home,LA Clippers,27,-16.5,W,7,-9.5
-10/26,home,Phoenix,21,-8.5,W,11,2.5
+10/22,home,Denver,8,-7.5,W,12,4.5
+10/25,home,LA Clippers,28,-16.5,W,7,-9.5
+10/26,home,Phoenix,20,-8.5,W,11,2.5
 10/28,away,Dallas,13,-5.5,L,24,-29.5
 10/31,away,Houston,3,2.5,L,21,-18.5
-11/02,away,Cleveland,18,4.5,W,5,9.5
-11/04,home,Cleveland,18,-3.5,W,8,4.5
-11/06,away,Memphis,8,-4.5,W,31,26.5
-11/07,home,Washington,25,-12.5,W,39,26.5
-11/10,away,Portland,11,-1.5,L,20,-21.5
-11/11,away,Portland,11,2.5,L,10,-7.5
-11/13,away,LA Clippers,27,-6.5,L,1,-7.5
+11/02,away,Cleveland,17,4.5,W,5,9.5
+11/04,home,Cleveland,17,-3.5,W,8,4.5
+11/06,away,Memphis,9,-4.5,W,31,26.5
+11/07,home,Washington,26,-12.5,W,39,26.5
+11/10,away,Portland,10,-1.5,L,20,-21.5
+11/11,away,Portland,10,2.5,L,10,-7.5
+11/13,away,LA Clippers,28,-6.5,L,1,-7.5
 11/15,away,Sacramento,30,-12.5,W,22,9.5
-11/18,home,Atlanta,12,-6.5,L,5,-11.5
-11/20,home,New Orleans,28,-10.5,W,6,-4.5
+11/18,home,Atlanta,11,-6.5,L,5,-11.5
+11/20,home,New Orleans,27,-10.5,W,6,-4.5
 11/22,away,Miami,19,4.5,L,10,-5.5
-11/23,away,Indiana,15,-4.5,L,5,-9.5
+11/23,away,Indiana,18,-4.5,L,5,-9.5
 11/25,home,Minnesota,4,-2.5,L,7,-9.5
 11/28,away,Milwaukee,29,-13.5,L,8,-21.5
-11/30,away,Brooklyn,26,-9.5,W,8,-1.5
-12/02,home,Brooklyn,26,-12.5,L,8,-20.5
+11/30,away,Brooklyn,25,-9.5,W,8,-1.5
+12/02,home,Brooklyn,25,-12.5,L,8,-20.5
 12/06,home,LA Lakers,7,-1.5,L,4,-5.5
-12/10,away,Phoenix,21,-3.5,W,19,15.5
-12/13,home,Toronto,17,-3.5,W,6,2.5
+12/10,away,Phoenix,20,-3.5,W,19,15.5
+12/13,home,Toronto,15,-3.5,W,6,2.5
 12/16,home,Sacramento,30,-15.5,W,11,-4.5
 12/18,away,Charlotte,22,-3.5,L,12,-15.5
-12/20,away,Atlanta,12,1.5,W,10,11.5
+12/20,away,Atlanta,11,1.5,W,10,11.5
 12/22,home,Detroit,6,1.5,L,10,-8.5
-12/23,away,New Orleans,28,-2.5,W,10,7.5
+12/23,away,New Orleans,27,-2.5,W,10,7.5
 12/25,away,Minnesota,4,4.5,W,7,11.5
 12/27,away,Houston,3,17.5,W,17,34.5
 12/29,home,Milwaukee,29,-12.5,W,12,-0.5
+12/31,home,Miami,19,-2.5,W,5,2.5

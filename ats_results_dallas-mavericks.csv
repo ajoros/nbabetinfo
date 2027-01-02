@@ -14,12 +14,12 @@ date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
 11/14,away,Cleveland,17,-8.5,L,10,-18.5
 11/15,away,Boston,2,14.5,L,37,-22.5
 11/18,home,Golden State,21,-5.5,W,22,16.5
-11/21,home,LA Clippers,27,-5.5,W,10,4.5
+11/21,home,LA Clippers,28,-5.5,W,10,4.5
 11/22,away,Utah,24,-2.5,W,2,-0.5
 11/24,away,Denver,8,7.5,W,19,26.5
 11/27,away,Phoenix,20,4.5,W,4,8.5
 11/30,home,Boston,2,2.5,L,24,-21.5
-12/02,home,Orlando,15,-1.5,L,8,-9.5
+12/02,home,Orlando,16,-1.5,L,8,-9.5
 12/04,home,San Antonio,1,8.5,L,7,1.5
 12/10,home,Portland,10,-1.5,W,34,32.5
 12/14,home,Milwaukee,29,-7.5,W,15,7.5
@@ -30,3 +30,4 @@ date,home_away,opponent,opp_rank,spread,result,margin,ats_diff
 12/23,away,Sacramento,30,-7.5,W,6,-1.5
 12/26,home,Phoenix,20,-2.5,W,8,5.5
 12/29,home,Miami,19,2.5,W,16,18.5
+01/01,away,Houston,3,13.5,W,10,23.5
